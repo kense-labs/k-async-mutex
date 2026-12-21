@@ -2,6 +2,11 @@
 
 All notable changes to `k-async-mutex` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- Added `is_open`, `is_locked`, `try_lock`, and `unlock` to `async_mutex`.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
